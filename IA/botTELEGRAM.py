@@ -2,7 +2,7 @@ from telegram.ext import Application, MessageHandler, filters
 import ollama
 
 
-TELEGRAM_TOKEN = "8380066373:AAHXmKz9Kei7hOUL40bNdAyr4sivL6zKkeA"
+TELEGRAM_TOKEN = "" #TOKEN do BOT NO TELEGRAM
 
 
 async def responder(update, context):
