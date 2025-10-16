@@ -1,0 +1,4 @@
+<built-in method now of type object at 0x00007FF81AC61270> - ENCONTRADO: checagem_arquivos.txt
+<built-in method now of type object at 0x00007FF81AC61270>- NAO ENCONTRADO: relatorio.txt
+<built-in method now of type object at 0x00007FF81AC61270>- NAO ENCONTRADO: log_execucao.txt
+<built-in method now of type object at 0x00007FF81AC61270>- NAO ENCONTRADO: vagabundo.txt

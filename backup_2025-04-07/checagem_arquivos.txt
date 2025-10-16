@@ -1,0 +1,5 @@
+2025-04-05 13:41:27.393899 - Arquivo "dados.csv" - Nao Encontrado dados.csv, 2025-04-05 13:41:27.393899
+2025-04-05 13:41:27.393899 - Arquivo "usuarios.txt" - Nao Encontrado usuarios.txt, 2025-04-05 13:41:27.393899
+2025-04-05 13:41:27.393899 - Arquivo "config.yaml" - Nao Encontrado config.yaml, 2025-04-05 13:41:27.393899
+2025-04-05 13:41:27.393899 - Arquivo "backup.zip" - Nao Encontrado backup.zip, 2025-04-05 13:41:27.393899
+2025-04-05 13:41:27.393899 - Arquivo "relatorio.txt" - Nao Encontrado relatorio.txt, 2025-04-05 13:41:27.393899

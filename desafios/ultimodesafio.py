@@ -1,0 +1,15 @@
+
+
+elevar = lambda x: x ** 2
+
+lista = [1,2,3,4,5,6]
+
+
+resultado = list(map(lambda x: x ** 2, lista))
+
+print(resultado)
+
+
+
+
+

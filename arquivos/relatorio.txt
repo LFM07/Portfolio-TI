@@ -1,0 +1,5 @@
+Erro crítico no sistema
+Usuário logado com sucesso
+Falha ao carregar módulo
+Operação concluída sem erros
+Falha na conexão com o servidor
