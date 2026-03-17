@@ -11,7 +11,7 @@ def ler_pdf(nome_arquivo):
             texto = "\n".join([pagina.extract_text() for pagina in pdf.pages if pagina.extract_text()])
         return texto
     except Exception as e:
-        print("❌ Erro ao ler o PDF:", e)
+        print(" Erro ao ler o PDF:", e)
         return None
 
 def chatbot_pdf(texto_pdf):
@@ -31,7 +31,7 @@ def chatbot_pdf(texto_pdf):
         
         print("\n🤖 IA:", resposta["message"]["content"])
 
-# 🟢 Início do Programa
+#  Início do Programa
 nome_arquivo = input("Digite o nome do arquivo PDF (que está na mesma pasta do script): ")
 texto_pdf = ler_pdf(nome_arquivo)
 
